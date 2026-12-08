@@ -1,0 +1,35 @@
+# Environment & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*secret*
+
+# Python virtual environments & caches
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.temp
+logs/
+.DS_Store
+Thumbs.db
+
+# Large regenerable synthetic CSV datasets (regenerate via training/generate_dataset.py)
+# Required model bundle, metadata, manifest, and evaluation_report.json remain tracked.
+artifacts/*.csv

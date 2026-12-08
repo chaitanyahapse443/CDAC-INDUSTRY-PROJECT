@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-08T05:58:26.011091+00:00",
+  "data_source_type": "SIMULATED",
+  "episodes_total": 360,
+  "episodes_per_scenario": 60,
+  "split_window_counts": {
+    "train": 6264,
+    "val": 2088,
+    "test": 2088
+  },
+  "class_distribution": {
+    "NO_LEAK": 4624,
+    "MODERATE_LEAK": 2104,
+    "SLOW_LEAK": 2044,
+    "CRITICAL_LEAK": 1391,
+    "AMBIENT_SPIKE": 277
+  },
+  "raw_csv": "synthetic_telemetry_episodes.csv",
+  "features_csv": "feature_windows_dataset.csv",
+  "note": "Episodes split strictly by episode_id prior to window extraction."
+}

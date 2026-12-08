@@ -1,0 +1,102 @@
+{
+  "model_version": "m1-hybrid-v1.0.0",
+  "trained_at": "2026-12-08T05:58:30.401003+00:00",
+  "data_source_type": "SIMULATED",
+  "feature_count": 40,
+  "feature_names": [
+    "short_current_ppm",
+    "short_mean_ppm",
+    "short_max_ppm",
+    "short_min_ppm",
+    "short_baseline_delta_ppm",
+    "short_drop_from_peak_ppm",
+    "short_peak_recovery_ratio",
+    "short_slope_ppm_per_sec",
+    "short_recent_slope_ppm_per_sec",
+    "short_acceleration_ppm_per_sec2",
+    "short_peak_to_mean_ratio",
+    "short_fraction_above_early_warning",
+    "short_fraction_above_elevated_warning",
+    "short_consecutive_rising_samples",
+    "short_cumulative_area_above_baseline",
+    "short_rolling_variance",
+    "short_rolling_std",
+    "short_missing_or_invalid_ratio",
+    "medium_current_ppm",
+    "medium_mean_ppm",
+    "medium_max_ppm",
+    "medium_min_ppm",
+    "medium_baseline_delta_ppm",
+    "medium_drop_from_peak_ppm",
+    "medium_peak_recovery_ratio",
+    "medium_slope_ppm_per_sec",
+    "medium_recent_slope_ppm_per_sec",
+    "medium_acceleration_ppm_per_sec2",
+    "medium_peak_to_mean_ratio",
+    "medium_fraction_above_early_warning",
+    "medium_fraction_above_elevated_warning",
+    "medium_consecutive_rising_samples",
+    "medium_cumulative_area_above_baseline",
+    "medium_rolling_variance",
+    "medium_rolling_std",
+    "medium_missing_or_invalid_ratio",
+    "temperature_c_mean",
+    "humidity_pct_mean",
+    "ventilation_encoded",
+    "total_sample_count"
+  ],
+  "train_window_count": 6264,
+  "val_window_count": 2088,
+  "train_normal_anomaly_count": 2963,
+  "classifier_classes": [
+    "AMBIENT_SPIKE",
+    "CRITICAL_LEAK",
+    "MODERATE_LEAK",
+    "NO_LEAK",
+    "SLOW_LEAK"
+  ],
+  "validation_raw_accuracy": 0.9799,
+  "top_10_features": [
+    {
+      "feature": "short_baseline_delta_ppm",
+      "importance": 0.1062
+    },
+    {
+      "feature": "medium_baseline_delta_ppm",
+      "importance": 0.0961
+    },
+    {
+      "feature": "short_current_ppm",
+      "importance": 0.0715
+    },
+    {
+      "feature": "medium_current_ppm",
+      "importance": 0.0643
+    },
+    {
+      "feature": "short_max_ppm",
+      "importance": 0.0636
+    },
+    {
+      "feature": "medium_slope_ppm_per_sec",
+      "importance": 0.0497
+    },
+    {
+      "feature": "short_cumulative_area_above_baseline",
+      "importance": 0.0445
+    },
+    {
+      "feature": "medium_max_ppm",
+      "importance": 0.0407
+    },
+    {
+      "feature": "short_rolling_std",
+      "importance": 0.0379
+    },
+    {
+      "feature": "short_peak_to_mean_ratio",
+      "importance": 0.0362
+    }
+  ],
+  "limitations": "Models were trained exclusively on software-simulated LPG telemetry. Hardware deployment requires field calibration and domain validation."
+}
